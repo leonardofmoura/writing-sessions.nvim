@@ -6,10 +6,9 @@ A minimal plugin to monitor writing metrics in neovim.
 
 # Features
 
-- **Session Tracking:** Start and stop writing sessions using simple commands.
-- **Live Session Progress:** Check the status of your session at any time either via notification or your statusline.
-- **Writing metrics:** Monitor the length of your session, how many words you wrote, and your current WPH (words per hour).
-
+- Session Tracking: Start and stop writing sessions using simple commands.
+- Live Session Progress: Check the status of your session at any time either via notification or your statusline.
+- Writing metrics: Monitor the length of your session, how many words you wrote, and your current WPH (words per hour).
 
 # Requirements
 
