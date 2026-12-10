@@ -1,15 +1,12 @@
-# ✒️ writing-sessions.nvim ![alpha](https://img.shields.io/badge/status-alpha-orange) 
+# ✒️ writing-sessions.nvim
 
 A minimal plugin to monitor writing metrics in nvim.
-
-> [!CAUTION]
-> **Plugin in active development**
 
 ## Features
 
 - **Session Tracking:** Start and stop writing sessions using simple commands.
 - **Live Session Progress:** Check the status of your session at any time either via notification or your statusline.
-- **Writing metrics:** Monitor the length of your session, how many words you wrote your current WPH (words per hour).
+- **Writing metrics:** Monitor the length of your session, how many words you wrote, and your current WPH (words per hour).
 
 
 ## Requirements
@@ -38,11 +35,12 @@ Currently `writing-sessions` does not need any further configuration.
 This plugin offers the following commands:
 
 
-| Command   | Descriptiom   |
+| Command   | Description   |
 |--------------- | --------------- |
 | `:WritingStart`   | Start a new writing session, capturing current word count |
 | `:WritingProgress` | Show the current session stats in a notification (time, word count and WPH) |
 | `:WritingStop`   | Terminate current session and display session summary in a notification (time, word count and WPH) |
+| `:WritingResume`   | Resume the previosuly terminated writing session. This command can be used in combination with `:WritingStop` to resume/pause a session until a new session is started |
 
 
 ### Statusline integration
