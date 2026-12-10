@@ -2,9 +2,7 @@
 
 A minimal plugin to monitor writing metrics in neovim.
 
-<!-- panvimdoc-ignore-start -->
 <img width="1244" height="661" alt="Writing Session example" src="https://github.com/user-attachments/assets/d65336ab-7a7c-4245-9911-e3e57000c540" />
-<!-- panvimdoc-ignore-end -->
 
 ## Features
 
@@ -67,8 +65,4 @@ Using [lualine](https://github.com/nvim-lualine/lualine.nvim) to display as the 
 }
 ```
 
-<!-- panvimdoc-ignore-start -->
-It looks like this:
-
 <img width="2060" height="25" alt="image" src="https://github.com/user-attachments/assets/42e1ee69-69b8-4a0a-bd02-a3dc29edc673" />
-<!-- panvimdoc-ignore-end -->
