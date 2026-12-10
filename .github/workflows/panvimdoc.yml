@@ -2,7 +2,7 @@ name: panvimdoc
 
 on:
   push:
-    branches: [main, dev]
+    branches: [main]
     paths:
       - README.md
       - .github/workflows/panvimdoc.yml
@@ -23,6 +23,7 @@ jobs:
           description: "A minimal plugin to monitor writing metrics in neovim."
           toc: true
           demojify: true
+          ignorerawblocks: true
 
       - uses: stefanzweifel/git-auto-commit-action@v7.2.1
         with:

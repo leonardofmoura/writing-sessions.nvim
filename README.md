@@ -65,6 +65,4 @@ Using [lualine](https://github.com/nvim-lualine/lualine.nvim) to display as the 
 }
 ```
 
-It looks like this:
-
 <img width="2060" height="25" alt="image" src="https://github.com/user-attachments/assets/42e1ee69-69b8-4a0a-bd02-a3dc29edc673" />
