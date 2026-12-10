@@ -1,6 +1,6 @@
 # ✒️ writing-sessions.nvim
 
-A minimal plugin to monitor writing metrics in nvim.
+A minimal plugin to monitor writing metrics in neovim.
 
 ## Features
 
@@ -42,10 +42,24 @@ This plugin offers the following commands:
 | `:WritingStop`   | Terminate current session and display session summary in a notification (time, word count and WPH) |
 | `:WritingResume`   | Resume the previosuly terminated writing session. This command can be used in combination with `:WritingStop` to resume/pause a session until a new session is started |
 
+### Visualization
+
+Writing session notifications use the following format:
+
+`total words | session durarion | wph`
+
+<!-- panvimdoc-ignore-start -->
+![Session notification example](assets/notification_example.png)
+<!-- panvimdoc-ignore-end -->
 
 ### Statusline integration
 
 To see your session progress in real time, you can add the `get_statusline_info` function in your statusline configuration. This will display session time and the number of words written in the current session (further configuration coming soon).
+
+<!-- panvimdoc-ignore-start -->
+![Statusline information example](assets/statusline_example.png)
+<!-- panvimdoc-ignore-end -->
+
 
 Using [lualine](https://github.com/nvim-lualine/lualine.nvim) to display as the first item on the right section of the screen:
 
