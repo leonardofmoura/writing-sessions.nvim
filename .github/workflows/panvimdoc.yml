@@ -1,0 +1,31 @@
+name: panvimdoc
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - .github/workflows/panvimdoc.yml
+
+permissions:
+  contents: write
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    name: pandoc to vimdoc
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: kdheepak/panvimdoc@main
+        with:
+          vimdoc: "writing-sessions"
+          version: "NVIM v0.8.0"
+          description: "A minimal plugin to monitor writing metrics in neovim."
+          toc: true
+          demojify: true
+
+      - uses: stefanzweifel/git-auto-commit-action@v7.2.1
+        with:
+          commit_message: "docs: Auto generate vimdoc"
+          branch: ${{ github.head_ref }}
+
