@@ -2,6 +2,10 @@
 
 A minimal plugin to monitor writing metrics in neovim.
 
+<!-- panvimdoc-ignore-start -->
+<img width="1244" height="661" alt="Writing Session example" src="https://github.com/user-attachments/assets/d65336ab-7a7c-4245-9911-e3e57000c540" />
+<!-- panvimdoc-ignore-end -->
+
 ## Features
 
 - **Session Tracking:** Start and stop writing sessions using simple commands.
@@ -44,22 +48,11 @@ This plugin offers the following commands:
 
 ### Visualization
 
-Writing session notifications use the following format:
-
-`total words | session durarion | wph`
-
-<!-- panvimdoc-ignore-start -->
-![Session notification example](assets/notification_example.png)
-<!-- panvimdoc-ignore-end -->
+Writing session notifications use the format: `total words | session durarion | wph`
 
 ### Statusline integration
 
 To see your session progress in real time, you can add the `get_statusline_info` function in your statusline configuration. This will display session time and the number of words written in the current session (further configuration coming soon).
-
-<!-- panvimdoc-ignore-start -->
-![Statusline information example](assets/statusline_example.png)
-<!-- panvimdoc-ignore-end -->
-
 
 Using [lualine](https://github.com/nvim-lualine/lualine.nvim) to display as the first item on the right section of the screen:
 
@@ -74,3 +67,8 @@ Using [lualine](https://github.com/nvim-lualine/lualine.nvim) to display as the 
 }
 ```
 
+<!-- panvimdoc-ignore-start -->
+It looks like this:
+
+<img width="2060" height="25" alt="image" src="https://github.com/user-attachments/assets/42e1ee69-69b8-4a0a-bd02-a3dc29edc673" />
+<!-- panvimdoc-ignore-end -->
